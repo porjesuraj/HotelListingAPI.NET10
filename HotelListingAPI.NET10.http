@@ -1,0 +1,39 @@
+@HotelListingAPI.NET10_HostAddress = https://localhost:7020
+
+GET {{HotelListingAPI.NET10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{HotelListingAPI.NET10_HostAddress}}/api/hotel
+
+###
+
+POST {{HotelListingAPI.NET10_HostAddress}}/api/hotel
+Content-Type: application/json
+
+{
+  "id": 5,
+  "name": "grand",
+  "address": "dehu",
+  "rating": 4.5
+}
+
+###
+
+@id=5
+GET {{HotelListingAPI.NET10_HostAddress}}/api/hotel/{{id}}
+
+###
+
+PUT {{HotelListingAPI.NET10_HostAddress}}/api/hotel/{{id}}
+Content-Type: application/json
+
+{
+   "id": 5,
+  "name": "test",
+  "address": "dehu",
+  "rating": 4.5
+}
+
+###
